@@ -1174,16 +1174,6 @@ export const papersCitingParcels: Paper[] = [
   },
   {
     title:
-      'Observations of a Filamentous Intrusion and Vigorous Submesoscale Turbulence within a Cyclonic Mesoscale Eddy',
-    published_info: 'Journal of Physical Research, 53, 1615-1627.',
-    authors:
-      'Hu, Z, H Lin, Z Liu, Z Cao, F Zhang, Z Jiang, Y Zhang, K Zhou, M Dai (2023)',
-    doi: 'https://doi.org/10.1175/JPO-D-22-0189.1',
-    abstract:
-      'Oceanic submesoscale flows are considered to be a crucial conduit for the downscale transfer of oceanic mesoscale kinetic energy and upper-ocean material exchange, both laterally and vertically, but defining observations revealing submesoscale dynamics and/or transport properties remain sparse. Here, we report on an elaborate observation of a warm and fresh filament intruding into a cyclonic mesoscale eddy. By integrating cruise measurements, satellite observations, particle-tracking simulations, and the trajectory of a surface drifter, we show that the filament originated from an anticyclonic eddy immediately to the west of the cyclonic eddy, and the evolution of the filament was mainly due to the geostrophic flows associated with the eddy pair. Our observations reveal the mass exchange of the eddy pair and suggest that submesoscale flows can degrade the coherence of mesoscale eddies, providing important implications for the transport properties of mesoscale eddies. Vigorous submesoscale turbulence was found within the eddy core region, due to filamentous intrusion and frontogenesis. Our findings have thus offered novel insights into the dynamics and transport properties of oceanic submesoscale flows, which should be taken into account in their simulation and parameterization in ocean and climate models.',
-  },
-  {
-    title:
       'Coupling large-spatial scale larval dispersal modelling with barcoding to refine the amphi-Atlantic connectivity hypothesis in deep-sea seep mussels',
     published_info: 'Frontiers in Marine Science, 10 .',
     authors:
