@@ -3265,6 +3265,16 @@ export const papersCitingParcels: Paper[] = [
   },
   {
     title:
+      'Resolving reef-scale flows and local dispersal reveals connectivity pathways critical for coral resilience and actionable management applications',
+    published_info: 'Limnology and Oceanography',
+    authors:
+      'Bensadon, SL, CM Grimaldi, MVW Cuttler, EA Treml, CL Ross, RJ Lowe (2026)',
+    doi: 'https://doi.org/10.1002/lno.70574',
+    abstract:
+      'Coral connectivity, the process of larval transport and settlement between coral populations, is an important component of coral reef resilience and recovery. In nearshore reef systems, larval dispersal is governed by fine-scale hydrodynamic flows interacting with reef morphological structures, yet most connectivity models lack the spatial resolution needed to resolve these reef-scale processes, limiting their utility for local-scale management. Here, we develop a high-resolution (down to 25 m) biophysical model that couples wave and circulation dynamics to investigate coral connectivity at management-relevant scales in Coral Bay, a wave-driven fringing reef system within Ningaloo Reef, Northwestern Australia. Simulations spanning 30 years of coral spawning events from 1993 to 2022 revealed dominant patterns of larval exchange and long-term interannual variability in potential connectivity among individual reef patches and broader reef regions. We find that local dispersal within the reef-lagoon was shaped by wave-driven circulation and reef morphology, producing persistent northward transport and a relatively robust network to simulated coral mortality. Broad connectivity patterns identified southern and central regions as important contributors to larval exchange across Coral Bay, while network analysis identified reef patches and broader regions which contributed most strongly to network-wide potential connectivity. Although Coral Bay includes two sanctuary zones, several influential regions and reef patches identified by these analyses are located outside their boundaries, highlighting areas for potential zone expansion or enhanced protection. By resolving reef-scale dispersal across variable oceanographic conditions, this study aligns connectivity estimates with practical local management to guide both broad- and targeted patch-scale conservation strategies.',
+  },
+  {
+    title:
       'The sedimentary imprint of the Storegga tsunami in Northumberland, northern England',
     published_info: 'Natural Hazards',
     authors:
