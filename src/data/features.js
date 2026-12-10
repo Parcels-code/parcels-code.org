@@ -1,10 +1,10 @@
 export const Features = [
   {
-    title: 'Use data from any (curvilinear) grid',
-    text: 'Parcels works on model outputs including NEMO, POP, MITgcm, and more.',
+    title: 'Use data from any circulation model',
+    text: 'Parcels natively supports CopernicusMarine, NEMO, MITgcm, MOM, Delft3D, FESOM, ICON, SHAWSH, AIFS, and more.',
   },
   {
-    title: 'Combine data on different grids',
+    title: 'Combine data from different models',
     text: 'Create a single Parcels FieldSet from multiple different model outputs.',
   },
   {
@@ -13,7 +13,7 @@ export const Features = [
   },
   {
     title: 'Advect particles in 2D and 3D',
-    text: 'Use built-in kernels for Runge-Kutta4 and Runge-Kutta45 schemes.',
+    text: 'Use built-in kernels for Runge-Kutta2 and Runge-Kutta45 schemes.',
   },
   {
     title: 'Diffuse particles in 2D',
@@ -28,7 +28,7 @@ export const Features = [
     text: 'For example, to simulate aggregation or mortality.',
   },
   {
-    title: 'Output particle data in zarr format',
+    title: 'Output particle data in parquet format',
     text: 'For highly efficient output of particle data.',
   },
 ]
