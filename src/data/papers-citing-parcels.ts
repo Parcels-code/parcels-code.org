@@ -3275,6 +3275,26 @@ export const papersCitingParcels: Paper[] = [
   },
   {
     title:
+      'High Anthropogenic Carbon Content in Subantarctic Mode Water Is Driven by Accumulation Prior to Subduction',
+    published_info: 'Global Biogeochemical Cycles, 40, e2026GB009400',
+    authors: 'König, D, M Jutras, SM Bushinsky, I Cerovečki (2026)',
+    doi: 'https://doi.org/10.1029/2026GB009400',
+    abstract:
+      'Subantarctic Mode Water (SAMW) accumulates anthropogenic carbon (Cant) at rapid rates, acting as an important conduit for Cant to enter the ocean interior. However, there has never been an observational characterization of the mechanisms driving this efficient Cant uptake. We present two novel observational approaches to estimate Cant accumulation, which both rely on autonomous biogeochemical Argo float data and shipboard observations. In SAMW formation regions, we estimate Cant accumulation from carbon anomalies derived from spiciness. In the interior, we calculate the Cant change along SAMW subduction pathways. Cant accumulation rates differ among SAMW formed at different locations and in distinct density classes, with the fastest increases in the lightest and densest SAMW. At formation, Cant accumulation rates in these lightest (Indian) and densest (Pacific) SAMW density classes outpace local atmospheric carbon increases, likely linked to an increased supply of subtropical Cant and interior carbon, respectively. Cant accumulation is consistently faster in formation regions than along interior pathways for all density classes. This implies that accumulation before subduction is the primary source of Cant in SAMW and that mixing with surrounding water after subduction dilutes its Cant content. This highlights the importance of the complex processes leading to SAMW formation for the transfer of Cant into the ocean interior.',
+  },
+  {
+    title:
+      'A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1',
+    published_info:
+      'Journal of Geophysical Research: Oceans, 131, e2026JC024470',
+    authors:
+      'Arumi, C, I Vallès-Casanova, MR Mazloff, A Hernández-Guerra (2026)',
+    doi: 'https://doi.org/10.1029/2026JC024470',
+    abstract:
+      'We examine the pathways supplying the upper limb of the Atlantic Meridional Overturning Circulation (AMOC) and test the hypothesis that mesoscale variability strengthens the cold water route relative to the warm route. Using Lagrangian particle-tracking with Parcels and GLORYS12v1 velocity fields (1993–2018), we compare a simulation using the full 26-year data set (SIMeddy) with one using a climatological year (SIMclim). Particles are tracked backward-in-time from 6°S in the Atlantic to three gateways: Drake Passage (DP, 66°W), Agulhas Leakage (AL, 22°E: 32–50°S), and Weddell Gyre (WG, 22°E: 51–70°S). At 6°S, total transport is 15.3 Sv (SIMeddy) and 16.3 Sv (SIMclim), with AL dominating both (11.57 ± 1.32 and 13.90 ± 0.79 Sv, respectively). Cold route contributions are enhanced when mesoscale variability is resolved: DP contributes 3.71 ± 0.55 Sv (SIMeddy) versus 2.39 ± 0.49 Sv (SIMclim), and a WG contribution (0.06 ±0.02 Sv) emerges only in SIMeddy. Suppressing mesoscale variability systematically weakens the cold pathways and strengthens the warm route, despite an unchanged mean circulation. Along their northward trajectories, waters from all gateways undergo substantial thermohaline transformation and converge toward similar temperature-salinity properties at 6°S. The colder, fresher DP and WG waters experience larger thermohaline changes than the warmer, saltier AL waters, with the most intense transformations in Agulhas Rings, Malvinas Current, Zapiola Drift, Brazil-Malvinas Confluence, Subantarctic Front, and Antarctic Circumpolar Current. Our results show that mesoscale eddies and high-frequency variability can substantially alter AMOC upper-limb route partitioning. These findings also provide a reference for evaluating the realism of future ocean reanalyzes and models.',
+  },
+  {
+    title:
       'The sedimentary imprint of the Storegga tsunami in Northumberland, northern England',
     published_info: 'Natural Hazards',
     authors:
