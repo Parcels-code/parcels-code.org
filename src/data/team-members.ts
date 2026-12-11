@@ -2,13 +2,6 @@ import { CurrentTeamMember, PriorTeamMember } from '../types/team'
 
 export const CurrentTeamMembers: CurrentTeamMember[] = [
   {
-    name: 'Jamie Atkins',
-    position: 'Postdoctoral researcher',
-    description:
-      'Jamie develops biogeochemical sampling in the Virtual Ship Classroom.',
-    image: 'utrecht-team/JamieAtkins.jpg',
-  },
-  {
     name: 'Paolo Bellino Pasquali',
     position: 'Visiting MSc student',
     description:
@@ -21,15 +14,6 @@ export const CurrentTeamMembers: CurrentTeamMember[] = [
     description:
       'Meike develops parameterisations for the dynamics of macroplastic items in oceanic flows.',
     image: 'utrecht-team/MeikeBos.jpg',
-  },
-  {
-    name: 'Nick Hodgskin',
-    position: 'Research software engineer',
-    description: 'Nick supports the development and use of the parcels code.',
-    links: {
-      github: 'https://github.com/veckothegecko/',
-    },
-    image: 'utrecht-team/NickHodgskin.jpg',
   },
   {
     name: 'Jimena Medina Rubio',
@@ -94,6 +78,10 @@ export const PriorTeamMembers: PriorTeamMember[] = [
   {
     name: 'Margo van Asschenbergh',
     position: 'BSc student',
+  },
+  {
+    name: 'Jamie Atkins',
+    position: 'Postdoctoral researcher',
   },
   {
     name: 'Deborah Bassotto',
@@ -229,6 +217,10 @@ export const PriorTeamMembers: PriorTeamMember[] = [
   {
     name: 'Anna van Herwijnen',
     position: 'BSc student',
+  },
+  {
+    name: 'Nick Hodgskin',
+    position: 'Research software engineer',
   },
   {
     name: 'Luuk van den Hoven',
