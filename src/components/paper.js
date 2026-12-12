@@ -18,34 +18,51 @@ export const Paper = ({
       overflow='hidden'
     >
       <h2>
-        <Accordion.ItemTrigger px={4} py={2} cursor='pointer'>
-          <Accordion.ItemIndicator mx={8} />
-          <Stack direction='column'>
-            <Box as='b' textAlign='left'>
-              {title}
-            </Box>
-            <Box textAlign='left'>{authors}</Box>
-            <Box as='i' textAlign='left'>
-              {published_info}
-            </Box>
-            <Link
-              textAlign='left'
-              href={doi}
-              color='blue.500'
-              target='_blank'
-              rel='noopener noreferrer'
-              onClick={(e) => {
-                e.stopPropagation()
-              }}
-            >
-              View paper
-            </Link>
-            {number && (
-              <Box as='i' color='gray.500' textAlign='left'>
-                Article #{number}
+        <Accordion.ItemTrigger asChild>
+          <Box
+            as='div'
+            px={4}
+            py={2}
+            cursor='pointer'
+            userSelect='text'
+            role='button'
+            tabIndex={0}
+            onClickCapture={(event) => {
+              const selection = window.getSelection()
+              if (selection && !selection.isCollapsed) {
+                event.preventDefault()
+                event.stopPropagation()
+              }
+            }}
+          >
+            <Accordion.ItemIndicator mx={8} />
+            <Stack direction='column'>
+              <Box as='b' textAlign='left'>
+                {title}
               </Box>
-            )}
-          </Stack>
+              <Box textAlign='left'>{authors}</Box>
+              <Box as='i' textAlign='left'>
+                {published_info}
+              </Box>
+              <Link
+                textAlign='left'
+                href={doi}
+                color='blue.500'
+                target='_blank'
+                rel='noopener noreferrer'
+                onClick={(e) => {
+                  e.stopPropagation()
+                }}
+              >
+                View paper
+              </Link>
+              {number && (
+                <Box as='i' color='gray.500' textAlign='left'>
+                  Article #{number}
+                </Box>
+              )}
+            </Stack>
+          </Box>
         </Accordion.ItemTrigger>
       </h2>
       <Accordion.ItemContent>

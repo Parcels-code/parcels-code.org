@@ -1,6 +1,9 @@
-// utils/sanitizeHtml.js
-import { sanitize } from 'isomorphic-dompurify'
+import DOMPurify from 'dompurify'
 
 export function sanitizeHTML(html) {
-  return sanitize(html)
+  if (typeof window === 'undefined') {
+    return ''
+  }
+
+  return DOMPurify.sanitize(html)
 }
