@@ -14,7 +14,7 @@ In recent days we’ve come across a bug in an application kernel of `parcels`. 
 
 Up until the fix in [v3.1.3](https://github.com/Parcels-code/Parcels/releases/tag/v3.1.3) (see [PR #2133](https://github.com/Parcels-code/Parcels/pull/2133)), the kernel only computed the density anomaly $r$, and did not include the vertical reference profile. At the ocean surface this isn’t a problem, as $r_0(z=0) = 0$ and so the computed density was correct. However, $r_0(z)>0$ below the ocean surface, and at relatively deep depths, this value can be significant. For example, at 100 m depth this value is 0.46443 kg/m$^3$ and at 500 m depth this value is 2.31175 kg/m$^3$, see the figure below.
 
-![Vertical reference profile as a function of depth](/posts/polyteos10-kernel/depth_vs_r0.png)
+![Vertical reference profile as a function of depth](https://parcels-code.org/posts/polyteos10-kernel/depth_vs_r0.png)
 
 By using the kernel implementation before the fix in PR [#2133](https://github.com/Parcels-code/Parcels/pull/2133), the seawater density at depths below the ocean surface were being underestimated, as the actual seawater density would have otherwise been higher. Simulations that computed vertical velocities (such as sinking/rise velocities) using density differences between a particle and its surrounding seawater may have been impacted.
 
