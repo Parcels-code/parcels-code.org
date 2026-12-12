@@ -64,7 +64,16 @@ export const HeroBanner = () => {
                   target='_blank'
                   rel='noopener noreferrer'
                 >
-                  Get Started <LuExternalLink />
+                  Documentation <LuExternalLink />
+                </a>
+              </Button>
+              <Button variant={'outline'} colorPalette={'blue'} asChild>
+                <a
+                  href='https://github.com/OceanParcels/parcels'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                >
+                  GitHub <LuExternalLink />
                 </a>
               </Button>
             </Stack>
