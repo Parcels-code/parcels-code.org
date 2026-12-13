@@ -60,7 +60,7 @@ export const HeroBanner = () => {
             >
               <Button variant={'outline'} colorPalette={'blue'} asChild>
                 <a
-                  href='https://docs.parcels-code.org/en/latest/user_guide/gettingstarted_quickstart.html'
+                  href='https://docs.parcels-code.org/en/latest/user_guide/index.html'
                   target='_blank'
                   rel='noopener noreferrer'
                 >
