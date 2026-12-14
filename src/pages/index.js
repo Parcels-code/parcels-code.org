@@ -1,4 +1,4 @@
-import { Projects, Features, HeroBanner, Funders } from '@/components'
+import { Projects, Features, HeroBanner, Funders, Models } from '@/components'
 
 import { Layout } from '@/components/layout'
 
@@ -13,6 +13,7 @@ export default function IndexPage() {
       // enableBanner
     >
       <HeroBanner />
+      <Models />
       <Features />
       <Projects />
       <Funders />
