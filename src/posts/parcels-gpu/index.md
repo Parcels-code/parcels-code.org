@@ -6,7 +6,7 @@ authors:
     github: wyatt-fluidnumerics
   - name: Erik van Sebille
     github: erikvansebille
-summary: "GPU support is now available in Parcels, allowing you to massively accelerate large particle computations."
+summary: 'GPU support is now available in Parcels, allowing you to massively accelerate large particle computations.'
 ---
 
 We are excited to announce that we have recently updated Parcels to support GPU-accelerated simulations of Lagrangian trajectories! Following the release of [Parcels v4](https://parcels-code.org/blog/parcels-v4), we
@@ -20,13 +20,15 @@ v3 with JIT compilation:
 
 <figure>
   <img
-    src="https://parcels-code.org/posts/parcels-gpu/simulation_gpu_compute_time_with_v3.png"
-    alt="Compute time against the number of particles for Parcels v4 with NumPy and Parcels v3 with JIT on one CPU core, and for Parcels v4 with CuPy on an NVIDIA V100, an NVIDIA A100 and an AMD MI300A"
+    src='https://parcels-code.org/posts/parcels-gpu/simulation_gpu_compute_time_with_v3.png'
+    alt='Compute time against the number of particles for Parcels v4 with NumPy and Parcels v3 with JIT on one CPU core, and for Parcels v4 with CuPy on an NVIDIA V100, an NVIDIA A100 and an AMD MI300A'
     style={{ width: '50%', display: 'block', margin: '0 auto' }}
   />
   <figcaption style={{ fontSize: '0.8em', opacity: 0.6, textAlign: 'center' }}>
-    Compute time of a one-day simulation with AdvectionRK2_3D (96 time steps of 15 minutes) on a curvilinear C-grid ocean model with 768 × 424 cells and 50 depth levels, against the number of particles.
-    </figcaption>
+    Compute time of a one-day simulation with AdvectionRK2_3D (96 time steps of
+    15 minutes) on a curvilinear C-grid ocean model with 768 × 424 cells and 50
+    depth levels, against the number of particles.
+  </figcaption>
 </figure>
 
 Currently, Parcels' GPU support is very new, and is not fully integrated with some of our other [performance optimizations](https://docs.parcels-code.org/en/latest/user_guide/simulation_performance.html) that aim
