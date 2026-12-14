@@ -1,9 +1,5 @@
 export const Features = [
   {
-    title: 'Use data from any circulation model',
-    text: 'Parcels natively supports CopernicusMarine, NEMO, MITgcm, MOM, Delft3D, FESOM, ICON, SHAWSH, AIFS, and more.',
-  },
-  {
     title: 'Combine data from different models',
     text: 'Create a single Parcels FieldSet from multiple different model outputs.',
   },
