@@ -59,7 +59,12 @@ export const Header = () => {
             flex={{ base: 1, md: 'auto' }}
             justify={{ base: 'start', md: 'start' }}
           >
-            <Link href={'/'} display={'flex'} alignItems={'center'}>
+            <Link
+              href={'/'}
+              display={'flex'}
+              alignItems={'center'}
+              textDecoration='none'
+            >
               <ColorModeImage
                 w={48}
                 lightSrc={'/parcels-assets/logo-horo.svg'}

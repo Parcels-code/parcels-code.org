@@ -28,6 +28,7 @@ const MobileNavItem = ({ href, children, label }) => {
         py={2}
         justifyContent={'space-between'}
         alignItems={'center'}
+        textDecoration='none'
         _hover={{
           textDecoration: 'none',
         }}
@@ -65,7 +66,12 @@ const MobileNavItem = ({ href, children, label }) => {
             {' '}
             {children &&
               children.map((child, index) => (
-                <Link key={index} href={child.href ?? '#'} py={2}>
+                <Link
+                  key={index}
+                  href={child.href ?? '#'}
+                  py={2}
+                  textDecoration='none'
+                >
                   {child.label}
                 </Link>
               ))}

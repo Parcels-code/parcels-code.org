@@ -19,6 +19,7 @@ const NavLink = ({ navItem }) => (
     whiteSpace={'nowrap'}
     flexShrink={0}
     color={{ base: 'gray.600', _dark: 'gray.200' }}
+    textDecoration='none'
     _hover={{
       textDecoration: 'none',
       color: { base: 'gray.800', _dark: 'white' },
@@ -75,6 +76,7 @@ const DesktopSubNav = ({ label, href, subLabel }) => {
       display={'block'}
       p={2}
       rounded={'md'}
+      textDecoration='none'
       _hover={{ bg: { base: 'blue.50', _dark: 'gray.900' } }}
     >
       <Stack direction={'row'} align={'center'}>
