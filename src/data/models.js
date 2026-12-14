@@ -6,21 +6,15 @@ export const Models = [
     url: 'https://marine.copernicus.eu/',
   },
   {
-    name: 'AIFS',
-    logo_light: '/model-logos/ECMWF_logo.svg.webp',
-    logo_dark: '/model-logos/ECMWF_logo.svg.webp',
-    url: 'https://www.ecmwf.int/en/forecasts/datasets/catalogue-ecmwf-real-time-products',
-  },
-  {
     name: 'NEMO',
-    logo_light: '/model-logos/NEMO_logo_Black.png.webp',
-    logo_dark: '/model-logos/NEMO_logo_Black.png.webp',
+    logo_light: '/model-logos/NEMO_logo.png',
+    logo_dark: '/model-logos/NEMO_logo_dark.png.webp',
     url: 'https://www.nemo-ocean.eu/',
   },
   {
     name: 'MOM',
     logo_light: '/model-logos/MOM_logo.png',
-    logo_dark: '/model-logos/MOM_logo.png',
+    logo_dark: '/model-logos/MOM_logo_dark.png',
     url: 'https://mom-ocean.github.io',
   },
   {
@@ -41,16 +35,16 @@ export const Models = [
     logo_dark: '/model-logos/CROCO_logo.png',
     url: 'https://www.croco-ocean.org/',
   },
-  {
-    name: 'ICON',
-    logo_light: '/model-logos/ICON_logo.png',
-    logo_dark: '/model-logos/ICON_logo_dark.png',
-    url: 'https://www.icon-model.org/',
-  },
+  // {
+  //   name: 'ICON',
+  //   logo_light: '/model-logos/ICON_logo.png',
+  //   logo_dark: '/model-logos/ICON_logo_dark.png',
+  //   url: 'https://www.icon-model.org/',
+  // },
   {
     name: 'Delft3D',
     logo_light: '/model-logos/Delft3D_logo.png',
-    logo_dark: '/model-logos/Delft3D_logo.png',
+    logo_dark: '/model-logos/Delft3D_logo_dark.png',
     url: 'https://www.deltares.nl/en/software/delft3d-4-suite/',
   },
   {
@@ -61,8 +55,14 @@ export const Models = [
   },
   {
     name: 'SWASH',
-    logo_light: '/model-logos/SWASH_logo.jpg.webp',
-    logo_dark: '/model-logos/SWASH_logo.jpg.webp',
+    logo_light: '/model-logos/SWASH_logo.png',
+    logo_dark: '/model-logos/SWASH_logo_dark.png',
     url: 'https://swash.sourceforge.net/',
+  },
+  {
+    name: 'AIFS',
+    logo_light: '/model-logos/ECMWF_logo.svg.webp',
+    logo_dark: '/model-logos/ECMWF_logo.svg.webp',
+    url: 'https://www.ecmwf.int/en/forecasts/datasets/catalogue-ecmwf-real-time-products',
   },
 ]

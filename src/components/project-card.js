@@ -29,7 +29,7 @@ export const ProjectCard = ({
         textDecoration: 'none',
       }}
     >
-      <Link href={repo || homepage}>
+      <Link href={repo || homepage} textDecoration='none'>
         <Card.Body p={0} h='full'>
           <Stack
             direction={'column'}

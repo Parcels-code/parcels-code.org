@@ -8,7 +8,7 @@ import { Heading } from '@/components/mdx'
 
 export const Models = () => {
   const models = React.useMemo(() => data, [])
-  const columns = { base: 2, md: 4, lg: 6 }
+  const columns = { base: 2, md: 4, lg: 4 }
   const gapPx = 24 // gap={6} in the Chakra spacing scale
   const flexBasis = (n) => `0 0 calc(100% / ${n} - ${((n - 1) * gapPx) / n}px)`
 
@@ -25,13 +25,14 @@ export const Models = () => {
   return (
     <Box id={'models'} as='section'>
       <Container maxW='container.lg' centerContent>
-        <Heading as='h1' size='2xl'>
-          Models
+        <Heading as='h1' size='2xl' mt={4} mb={2}>
+          Supported circulation models
         </Heading>
 
         <Box my={8}>
           <Text fontSize={'lg'}>
-            Parcels can be used with data from the following models:
+            Parcels can be used with data from the following (ocean) circulation
+            models.
           </Text>
 
           <Box
@@ -53,7 +54,7 @@ export const Models = () => {
                     lg: flexBasis(columns.lg),
                   }}
                   borderRight={getBorderRight(index)}
-                  pr={4}
+                  pr={2}
                 >
                   <Link href={model.url}>
                     <ColorModeImage
@@ -68,6 +69,13 @@ export const Models = () => {
               </Tooltip>
             ))}
           </Box>
+          <Text fontSize={'lg'}>
+            Check out the tutorials at{' '}
+            <Link href='https://docs.parcels-code.org/en/latest/user_guide/index.html#converting-model-data-to-fieldsets'>
+              Converting model data to FieldSets
+            </Link>{' '}
+            for more details.
+          </Text>
         </Box>
       </Container>
     </Box>
