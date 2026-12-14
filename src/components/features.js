@@ -27,7 +27,7 @@ export const Features = () => {
           datasets.
         </Text>
 
-        <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} gap={8} my={8}>
+        <SimpleGrid columns={{ base: 1, md: 2, lg: 3 }} gap={8} my={8}>
           {features.map((feature, index) => (
             <HStack key={index} align={'top'} my={2}>
               <Box color={'green.400'}>

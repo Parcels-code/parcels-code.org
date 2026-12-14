@@ -31,4 +31,8 @@ export const Features = [
     title: 'Output particle data in parquet format',
     text: 'For highly efficient output of particle data.',
   },
+  {
+    title: 'Run simulations on GPUs',
+    text: 'Accelerate simulations with large numbers of particles on NVIDIA and AMD GPUs through CuPy.',
+  },
 ]
