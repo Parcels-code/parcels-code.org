@@ -1,4 +1,8 @@
 exclude = [
+    '^http://localhost:3000.*', # local development server
+    '^https://www\.npmjs\.com.*', # blocks automated requests
+    '^https://maps\.app\.goo\.gl.*', # short links are blocked by automated requests
+    '^https://www\.noordhollandsdagblad\.nl.*', # blocks automated requests
     '^https://doi\.org.*', # forbidden
     '^https://twitter\.com.*', # forbidden
     '^https://www\.researchgate\.net.*', # forbidden
