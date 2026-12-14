@@ -3295,6 +3295,16 @@ export const papersCitingParcels: Paper[] = [
   },
   {
     title:
+      'Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves',
+    published_info: 'Nature Climate Change',
+    authors:
+      'Naughten, KA, T Mitcham, J Jin, RS Smith, PR Holland, SK Liddicoat, CG Jones, AJ Payne  (2026)',
+    doi: 'https://doi.org/10.1038/s41558-026-02809-4',
+    abstract:
+      'Mass loss from the Antarctic ice sheet would accelerate if the cold ocean cavities beneath the Ross and Filchner–Ronne ice shelves transitioned to warm regimes. Here we use simulations of a global Earth system model with a fully coupled Antarctic ice sheet to determine when these tipping points could be triggered. We find global warming thresholds of 4.1 ± 1.3 °C above pre-industrial levels to tip the Ross cavity into warm conditions, and 5.5 ± 1.3 °C for the Filchner–Ronne. For the cavities to return to their cold states, the climate must cool beyond the original threshold temperatures, which requires centuries of strongly negative carbon emissions. Regardless of ocean recovery, the impact on the Antarctic ice sheet and global sea level is irreversible on multi-centennial timescales. These tipping points can be prevented by achieving the aims of the Paris Agreement, illustrating how climate policy over the coming decades will set the course of global sea-level rise for millennia.',
+  },
+  {
+    title:
       'The sedimentary imprint of the Storegga tsunami in Northumberland, northern England',
     published_info: 'Natural Hazards',
     authors:
