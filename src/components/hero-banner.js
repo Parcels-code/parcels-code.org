@@ -60,11 +60,29 @@ export const HeroBanner = () => {
             >
               <Button variant={'outline'} colorPalette={'blue'} asChild>
                 <a
-                  href='https://docs.parcels-code.org'
+                  href='https://docs.parcels-code.org/en/latest/user_guide/index.html'
                   target='_blank'
                   rel='noopener noreferrer'
                 >
                   Get Started <LuExternalLink />
+                </a>
+              </Button>
+              <Button variant={'outline'} colorPalette={'blue'} asChild>
+                <a
+                  href='https://docs.parcels-code.org'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                >
+                  Documentation <LuExternalLink />
+                </a>
+              </Button>
+              <Button variant={'outline'} colorPalette={'blue'} asChild>
+                <a
+                  href='https://github.com/OceanParcels/parcels'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                >
+                  GitHub <LuExternalLink />
                 </a>
               </Button>
             </Stack>
