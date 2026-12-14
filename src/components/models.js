@@ -53,7 +53,6 @@ export const Models = () => {
                     md: flexBasis(columns.md),
                     lg: flexBasis(columns.lg),
                   }}
-                  borderRight={getBorderRight(index)}
                   pr={2}
                 >
                   <Link href={model.url}>
