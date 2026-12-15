@@ -16,7 +16,7 @@ export const mapping = {
   code: (props) => <Code {...props} />,
   br: (props) => <Box height='24px' {...props} />,
   hr: (props) => <Hr {...props} />,
-  a: (props) => <Link color={'blue.400'} {...props} />,
+  a: (props) => <Link variant='text' {...props} />,
   p: (props) => <Text as='p' my={4} lineHeight='tall' {...props} />,
   ul: (props) => (
     <Box as='ul' listStyleType='disc' pt={2} pl={4} ml={2} {...props} />
