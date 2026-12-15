@@ -58,6 +58,14 @@ const config = defineConfig({
           variant: {
             plain: { color: 'inherit' },
             underline: { color: 'inherit' },
+            text: {
+              color: 'blue.400',
+              _hover: {
+                textDecoration: 'underline',
+                textUnderlineOffset: '3px',
+                textDecorationColor: 'currentColor/20',
+              },
+            },
           },
         },
       },
