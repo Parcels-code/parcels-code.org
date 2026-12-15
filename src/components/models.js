@@ -73,7 +73,11 @@ export const Models = () => {
             <Link href='https://docs.parcels-code.org/en/latest/user_guide/index.html#converting-model-data-to-fieldsets'>
               Converting model data to FieldSets
             </Link>{' '}
-            for more details.
+            for more details, or{' '}
+            <Link href='https://docs.parcels-code.org/en/latest/user_guide/convert_writing_functions.html'>
+              create your own converter function
+            </Link>{' '}
+            to run Parcels with any other model data.
           </Text>
         </Box>
       </Container>
