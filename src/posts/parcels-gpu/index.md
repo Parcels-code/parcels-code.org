@@ -10,7 +10,7 @@ summary: 'GPU support is now available in Parcels, allowing you to massively acc
 ---
 
 We are excited to announce that we have recently updated Parcels to support GPU-accelerated simulations of Lagrangian trajectories! Following the release of [Parcels v4](https://parcels-code.org/blog/parcels-v4), we
-turned our attention towards leveraging scientific Python tools to speed up Parcels' performance. We were particularly interested in improving performance for simulations with large numbers of particles (> ~100,000),
+turned our attention towards leveraging scientific Python tools to speed up Parcels' performance. We were particularly interested in improving performance for simulations with large numbers of particles (>&nbsp;~100,000),
 which lagged behind the speed of v3's JIT compilation.
 
 With this update, users can now hold the data variables of their xarray or uxarray datasets in [CuPy](https://cupy.dev/) arrays instead of [NumPy](https://numpy.org/) arrays when creating a [FieldSet](https://docs.parcels-code.org/en/latest/reference/parcels/FieldSet.html).
