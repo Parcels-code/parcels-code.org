@@ -1,4 +1,5 @@
 export const menuItems = [
+  { label: 'Models', href: '/#models' },
   { label: 'Features', href: '/#features' },
   { label: 'Projects', href: '/#projects' },
   { label: 'Funders', href: '/#funders' },

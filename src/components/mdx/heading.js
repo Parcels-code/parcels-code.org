@@ -17,9 +17,10 @@ export const Heading = (props) => (
       },
       '&[id]:hover a': { opacity: 1 },
     }}
-    {...props}
     mb='1em'
     mt='2em'
+    color={{ base: 'gray.600', _dark: 'gray.200' }}
+    {...props}
   >
     <Box pointerEvents='auto'>
       {props.children}

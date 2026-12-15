@@ -53,11 +53,19 @@ const config = defineConfig({
       // Restore v2's behaviour (inline, so long links inside paragraphs can
       // wrap, and inheriting the surrounding text colour).
       link: {
-        base: { display: 'inline' },
+        base: { display: 'inline', textDecoration: 'underline' },
         variants: {
           variant: {
             plain: { color: 'inherit' },
             underline: { color: 'inherit' },
+            text: {
+              color: 'blue.400',
+              _hover: {
+                textDecoration: 'underline',
+                textUnderlineOffset: '3px',
+                textDecorationColor: 'currentColor/20',
+              },
+            },
           },
         },
       },

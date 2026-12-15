@@ -27,14 +27,14 @@ export const Projects = () => {
   return (
     <Box id={'projects'} as='section'>
       <Container maxW='container.lg' centerContent>
-        <Heading as='h1' size='2xl'>
+        <Heading as='h1' size='2xl' mt={4} mb={2}>
           Projects
         </Heading>
 
         <Box my={8}>
           <Text fontSize={'lg'}>
-            This section lists some of the standalone packages and projects
-            developed with Parcels.
+            The standalone packages and projects below have been developed with
+            Parcels.
           </Text>
 
           <Grid

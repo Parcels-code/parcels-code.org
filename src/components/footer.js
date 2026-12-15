@@ -22,6 +22,7 @@ const FooterLinks = ({ title, items }) => {
             key={item.label}
             href={item.href}
             fontSize={'sm'}
+            textDecoration='none'
             _hover={{ color: 'blue.500' }}
           >
             {item.label}
