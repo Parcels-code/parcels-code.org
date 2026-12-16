@@ -37,9 +37,11 @@ export const Paper = ({
           >
             <Accordion.ItemIndicator mx={8} />
             <Stack direction='column'>
-              <Box as='b' textAlign='left'>
-                {title}
-              </Box>
+              <Box
+                as='b'
+                textAlign='left'
+                dangerouslySetInnerHTML={{ __html: title }}
+              />
               <Box textAlign='left'>{authors}</Box>
               <Box as='i' textAlign='left'>
                 {published_info}
