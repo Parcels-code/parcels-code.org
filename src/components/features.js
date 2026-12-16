@@ -1,12 +1,4 @@
-import {
-  Box,
-  Container,
-  HStack,
-  Icon,
-  SimpleGrid,
-  Text,
-  VStack,
-} from '@chakra-ui/react'
+import { Box, Container, HStack, Icon, Text, VStack } from '@chakra-ui/react'
 import React from 'react'
 
 import { Heading } from '@/components/mdx'
@@ -18,7 +10,7 @@ export const Features = () => {
   return (
     <Box id={'features'} as='section'>
       <Container maxW='container.lg' centerContent>
-        <Heading as='h1' size='2xl' mt={4} mb={2}>
+        <Heading as='h1' size='2xl' mt={8} mb={2}>
           Key Features & Capabilities
         </Heading>
         <Text fontSize={'lg'}>
@@ -27,9 +19,25 @@ export const Features = () => {
           datasets.
         </Text>
 
-        <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} gap={8} my={8}>
+        <Box
+          display='flex'
+          flexWrap='wrap'
+          justifyContent='center'
+          gap={8}
+          my={8}
+          w='full'
+        >
           {features.map((feature, index) => (
-            <HStack key={index} align={'top'} my={2}>
+            <HStack
+              key={index}
+              align={'top'}
+              my={2}
+              flex={{
+                base: '0 0 100%',
+                md: '0 0 calc((100% - 2rem) / 2)',
+                lg: '0 0 calc((100% - 4rem) / 3)',
+              }}
+            >
               <Box color={'green.400'}>
                 <Icon>
                   <LuCheck />
@@ -41,7 +49,7 @@ export const Features = () => {
               </VStack>
             </HStack>
           ))}
-        </SimpleGrid>
+        </Box>
       </Container>
     </Box>
   )

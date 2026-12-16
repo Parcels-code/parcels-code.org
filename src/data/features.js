@@ -24,6 +24,10 @@ export const Features = [
     text: 'For example, to simulate aggregation or mortality.',
   },
   {
+    title: 'Run simulations on GPUs',
+    text: 'Accelerate simulations with large numbers of particles on NVIDIA and AMD GPUs through CuPy.',
+  },
+  {
     title: 'Output particle data in parquet format',
     text: 'For highly efficient output of particle data.',
   },
