@@ -13,7 +13,7 @@ This project uses a combination of Javascript and Typescript (Javascript - as th
 
 ## Requirements
 
-1. [Node.js](https://nodejs.org/)
+1. [Node.js](https://nodejs.org/en)
 2. [npm](https://www.npmjs.com/)
 
 ## Installation for local development

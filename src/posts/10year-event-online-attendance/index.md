@@ -11,8 +11,8 @@ From Wednesday 1st to Friday 3rd October, we will host a series of presentations
 
 There are two links to attend online that remain the same for the entire event:
 
-1. You can attend presentations and workshops during the conference with Microsoft Teams after signing up to the webinar using [this link](https://edu.nl/rupnr) (https://edu.nl/rupnr).
+1. You can attend presentations and workshops during the conference with Microsoft Teams after signing up to the webinar using _[link removed]_.
 
-2. We setup an interactive online meeting with a 360° video stream in Utrecht to connect people online and in Utrecht. You can join this Microsoft Teams meeting with [this link](https://edu.nl/8wk6d) (https://edu.nl/8wk6d).
+2. We setup an interactive online meeting with a 360° video stream in Utrecht to connect people online and in Utrecht. You can join this Microsoft Teams meeting with _[link removed]_.
 
 For questions about oline attendence, write an email to [this email-address](parcels10online@outlook.com) (parcels10online@outlook.com).

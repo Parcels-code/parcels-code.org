@@ -31,7 +31,7 @@ We deployed the first batch of 24 drifters from the R/V Adriaen Coenen on 14 Nov
 
 # Tracking the 2024 batch
 
-We deployed the second batch of 12 drifters from just north of [Moddergat](https://www.google.com/maps/place/Moddergat,+Netherlands) on 25 April 2024. Their tracks can be seen in the interactive map below.
+We deployed the second batch of 12 drifters from just north of [Moddergat](https://maps.app.goo.gl/hgP9AxBu4nE4XAnUA) on 25 April 2024. Their tracks can be seen in the interactive map below.
 
 <iframe
   src='https://parcels-code.org/driftermap.html?fn=waddendrifters2024.json&anim_freq=1'
