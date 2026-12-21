@@ -7,7 +7,7 @@ authors:
 summary: 'On October 1-3 2025, we celebrated the 10 year anniversary of Parcels in Utrecht, Netherlands, with a workshop-conference-hackathon-party.'
 ---
 
-**In 2025, Parcels turned 10 years old!** To celebrate this milestone, we held a **workshop-conference-hackathon-party in [Utrecht](https://www.google.com/maps/place/Utrecht,+Netherlands) from October 1-3, 2025.**
+**In 2025, Parcels turned 10 years old!** To celebrate this milestone, we held a **workshop-conference-hackathon-party in [Utrecht](https://maps.app.goo.gl/6AktxhrNeESoJU6j9) from October 1-3, 2025.**
 
 The goal of the event was to showcase how Parcels is used by different researchers, and learn from each other. There were workshops, tutorials, hackathons and a mini-conference.
 
