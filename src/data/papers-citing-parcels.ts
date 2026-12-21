@@ -3304,6 +3304,33 @@ export const papersCitingParcels: Paper[] = [
       'Mass loss from the Antarctic ice sheet would accelerate if the cold ocean cavities beneath the Ross and Filchner–Ronne ice shelves transitioned to warm regimes. Here we use simulations of a global Earth system model with a fully coupled Antarctic ice sheet to determine when these tipping points could be triggered. We find global warming thresholds of 4.1 ± 1.3 °C above pre-industrial levels to tip the Ross cavity into warm conditions, and 5.5 ± 1.3 °C for the Filchner–Ronne. For the cavities to return to their cold states, the climate must cool beyond the original threshold temperatures, which requires centuries of strongly negative carbon emissions. Regardless of ocean recovery, the impact on the Antarctic ice sheet and global sea level is irreversible on multi-centennial timescales. These tipping points can be prevented by achieving the aims of the Paris Agreement, illustrating how climate policy over the coming decades will set the course of global sea-level rise for millennia.',
   },
   {
+    title: 'Global Near-Inertial Wave Spectra Shaped by Mesoscale Eddies',
+    published_info: 'Journal of Physical Oceanography',
+    authors: 'Conn, S, J Callies (2026)',
+    doi: 'https://doi.org/10.1175/JPO-D-25-0163.1',
+    abstract:
+      'Wind-forced near-inertial waves (NIWs) propagate through a sea of mesoscale eddies, which can fundamentally alter their evolution. The nature of this NIW–mesoscale interaction depends on how dispersive the waves are. For weakly dispersive waves, ray tracing suggests that the NIW frequency should be shifted by (1/2)ζ, where ζ is the mesoscale vorticity, and that the waves are refracted into anticyclones. Strongly dispersive waves, in contrast, retain the large-scale structure of the wind forcing and exhibit a small negative frequency shift. Previous in situ observational studies have indeed revealed varying degrees of NIW–mesoscale interaction. Here, observations of NIWs from drifters are used to map the geography of NIW–mesoscale interactions globally, and idealized simulations and a simple model are used to identify the underlying physical processes. Almost everywhere in the ocean, with the notable exception of the northeast Pacific, the NIW frequency is strongly modulated by the mesoscale vorticity, with the slope of the frequency shift versus vorticity taking values of approximately 0.4. Concentration of NIW energy into anticyclones is a common feature throughout the ocean. Other aspects of the observations, however, show signatures of strongly dispersive waves: a negative frequency shift and weaker concentration into anticyclones in regions with strong eddies, as well as weak modulation of the NIW frequency by mesoscale eddies in the northeast Pacific. The signatures of both weakly and strongly dispersive NIW behavior can be rationalized by the geography of the wave dispersiveness and the fact that wind forcing excites multiple vertical modes with different wave dispersiveness.',
+  },
+  {
+    title:
+      'Double-ITCZ Bias Reduces Southern Hemisphere Influence on Tropics via Oceanic Pathways',
+    published_info: 'Journal of Physical Oceanography',
+    authors:
+      'Cai, C, MT Luongo, A-L Deppenmeier, L Thompson, WS Kessler (2026)',
+    doi: 'https://doi.org/10.1029/2026GL122468',
+    abstract:
+      'Many coupled climate models exhibit an Intertropical Convergence Zone (ITCZ) south of the Equator in the annual-mean tropical Pacific that is more pronounced than observed. This bias impacts winds, wind-driven ocean circulation, including the meridional subtropical cells, and the zonal distribution of waters supplying the equatorial thermocline. To explore the impact of these biases, we compare particle pathways from a double-ITCZ-biased coupled climate simulation with those from an ocean simulation forced by atmospheric reanalysis. In the forced ocean simulation, Southern Hemisphere (SH) subducted waters travel directly to the equator in the Central and Eastern Pacific. In the coupled simulation, surface winds associated with the South Pacific Convergence Zone intensify the SH subsurface meridional potential vorticity gradient, blocking and diverting interior flow to western boundary currents. These circulation changes are accompanied by modifications of subducted water potential densities, altering equatorial water mass properties and potentially the simulation of decadal climate variability.',
+  },
+  {
+    title:
+      'From surfacing to stranding: The origins and dispersal dynamics of a neustonic siphonophore',
+    published_info: 'Limnology and Oceanography',
+    authors: 'Abedon, RB, M Beth Decker, CW Dunn, SH Church (2026)',
+    doi: 'https://doi.org/10.1002/lno.70526',
+    abstract:
+      'The Portuguese man-o-war, Physalia physalis, regularly washes ashore on the US East Coast, but the physical and biological processes that determine when and where these animals strand are not well understood. Here we integrate iNaturalist observational data with a biologically-informed particle-tracking model to investigate the origins, dispersal, and stranding dynamics of P. physalis in the northwest Atlantic Ocean, building on recently reported population genomic structure. We find that juvenile P. physalis largely appear in Florida and on the Gulf of Mexico coast in winter months, and we use these findings to initialize particle-tracking simulations based on observed juvenile distributions. Using models that incorporate Physalia drift hydrodynamics and high-resolution forcing data, we show that P. physalis undergo rapid Gulf Stream transport along the US East Coast, with seasonal reproduction and onshore wind patterns shaping distinct regional stranding peaks, consistent with observed stranding data from iNaturalist. Our results suggest that seasonal Gulf Stream dynamics, including eddy activity, influence P. physalis transport in offshore regions and modulate strandings north of Cape Hatteras. Our study highlights the Gulf Streams critical role in structuring planktonic distributions in the northwest Atlantic and reveals the transport dynamics that allow sailing species like P. physalis to disperse across vast regions of the ocean.',
+  },
+  {
     title:
       'The sedimentary imprint of the Storegga tsunami in Northumberland, northern England',
     published_info: 'Natural Hazards',
@@ -3321,5 +3348,15 @@ export const papersCitingParcels: Paper[] = [
     doi: 'https://doi.org/10.1007/s10113-026-02748-y',
     abstract:
       'In summer 2022, a catastrophic bloom in the Oder/Odra River (Germany–Poland) caused mass fish kills (~ 360 t). The river discharges into the Oder/Szczecin Lagoon, and understanding how the bloom affected the lagoon and the future perspectives is important for management measures. We combined long-term (1972–2024) phytoplankton data, high-resolution hydrodynamics and Lagrangian particle tracking to analyze how P. parvum spreads in the Lagoon and evaluate current and future P. parvum scenarios (e.g. ecological and socio-economic exposure maps). Our results suggest that riverine blooms are unlikely to spread extensively into the lagoon, and P. parvum observed on the German side in 2022 likely originated from local or previously established populations rather than being influenced by the bloom. In future scenarios, increasing drought frequency may support the long-term risk of toxic algae blooms in the Oder River. Monitoring, identifying Prymnesiophyceae and drought periods and our maps could serve as important management information.',
+  },
+  {
+    title:
+      'Importance of depth refugia for reef resilience and intervention on the Great Barrier Reef under future climate change',
+    published_info: 'Ecological Modelling',
+    authors:
+      'Grier, BT, T Iwanaga, P Ribeiro de Almeida, CJ Ani, SA Matthews (2027)',
+    doi: 'https://doi.org/10.1016/j.ecolmodel.2026.111876',
+    abstract:
+      'Coral reefs globally face unprecedented threats from climate change, with the Great Barrier Reef (GBR) experiencing cumulative stressors and increasingly severe declines in coral cover from thermal stress events. Understanding drivers behind reef resilience to climate impacts is critical for conservation planning and intervention strategies. A scenario-based population modelling approach was adopted with larval connectivity dynamics and environmental factors to assess coral reef resilience across the GBR using projected conditions under five Global Climate Models (GCMs). Projected coral cover was analysed for each reef’s ability to maintain positive carbonate production budgets under future conditions, using coral cover as a proxy. Larval connectivity patterns did not correlate with increases in maintenance of positive carbonate budgets. Instead, reef depth emerged as the primary predictor, with deeper reefs (>10 m) benefiting from reduced thermal exposure. These findings suggest that depth is a tangible and pragmatic reef characteristic to consider in future intervention practices for coral reef restoration. These results have important implications for reef management, indicating that depth should be considered as a key variable in conservation planning to maximize coral survival under continuing climate change.',
   },
 ]
